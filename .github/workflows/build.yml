@@ -27,9 +27,9 @@ jobs:
           if [ -f "./gradlew" ]; then
             ./gradlew build --no-daemon
           else
-            curl -L -o gradle.zip https://services.gradle.org/distributions/gradle-8.9-bin.zip
+            curl -L -o gradle.zip https://services.gradle.org/distributions/gradle-8.11.1-bin.zip
             unzip -q gradle.zip
-            ./gradle-8.9/bin/gradle build --no-daemon
+            ./gradle-8.11.1/bin/gradle build --no-daemon
           fi
 
       - name: Upload built jar
